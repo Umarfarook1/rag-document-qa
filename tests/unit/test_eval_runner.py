@@ -7,6 +7,7 @@ from rag_document_qa.types import Chunk, GoldPair, Question, RetrievedChunk
 
 
 def _gold(qid: str, text: str, doc_id: str = "d1") -> GoldPair:
+    """Gold."""
     return GoldPair(
         question=Question(id=qid, text=f"q-{qid}", metadata={}),
         gold_passages=[text],
