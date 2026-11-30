@@ -17,6 +17,7 @@ def _gold(qid: str, text: str, doc_id: str = "d1") -> GoldPair:
 
 
 def _r(rank: int, text: str, doc_id: str = "d1") -> RetrievedChunk:
+    """R."""
     return RetrievedChunk(
         chunk=Chunk(
             id=f"c{rank}",
