@@ -34,6 +34,7 @@ def _r(rank: int, text: str, doc_id: str = "d1") -> RetrievedChunk:
 
 
 def test_perfect_retriever_yields_perfect_metrics() -> None:
+    """Test perfect retriever yields perfect metrics."""
     pairs = [_gold("q1", "alpha"), _gold("q2", "beta")]
 
     def perfect(q: str) -> list[RetrievedChunk]:
