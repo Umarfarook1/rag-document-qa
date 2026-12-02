@@ -38,6 +38,7 @@ def test_perfect_retriever_yields_perfect_metrics() -> None:
     pairs = [_gold("q1", "alpha"), _gold("q2", "beta")]
 
     def perfect(q: str) -> list[RetrievedChunk]:
+        """Perfect."""
         if "q1" in q:
             return [_r(1, "alpha")]
         return [_r(1, "beta")]
