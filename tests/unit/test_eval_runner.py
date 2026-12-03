@@ -53,6 +53,7 @@ def test_perfect_retriever_yields_perfect_metrics() -> None:
 
 
 def test_broken_retriever_yields_zero_metrics() -> None:
+    """Test broken retriever yields zero metrics."""
     pairs = [_gold("q1", "alpha")]
 
     def broken(q: str) -> list[RetrievedChunk]:
