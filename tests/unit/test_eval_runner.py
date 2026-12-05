@@ -57,6 +57,7 @@ def test_broken_retriever_yields_zero_metrics() -> None:
     pairs = [_gold("q1", "alpha")]
 
     def broken(q: str) -> list[RetrievedChunk]:
+        """Broken."""
         return [_r(1, "totally unrelated")]
 
     rep = run_retrieval_eval(pairs, broken)
