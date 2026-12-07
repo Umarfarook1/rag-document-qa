@@ -66,6 +66,7 @@ def test_broken_retriever_yields_zero_metrics() -> None:
 
 
 def test_retriever_match_at_rank_3_lowers_recall_at_1() -> None:
+    """Test retriever match at rank 3 lowers recall at 1."""
     pairs = [_gold("q1", "alpha")]
 
     def retriever(q: str) -> list[RetrievedChunk]:
