@@ -70,6 +70,7 @@ def test_retriever_match_at_rank_3_lowers_recall_at_1() -> None:
     pairs = [_gold("q1", "alpha")]
 
     def retriever(q: str) -> list[RetrievedChunk]:
+        """Retriever."""
         return [_r(1, "wrong"), _r(2, "wrong"), _r(3, "alpha")]
 
     rep = run_retrieval_eval(pairs, retriever)
