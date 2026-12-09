@@ -80,6 +80,7 @@ def test_retriever_match_at_rank_3_lowers_recall_at_1() -> None:
 
 
 def test_retriever_error_recorded_per_query() -> None:
+    """Test retriever error recorded per query."""
     pairs = [_gold("q1", "alpha"), _gold("q2", "beta")]
 
     def flaky(q: str) -> list[RetrievedChunk]:
