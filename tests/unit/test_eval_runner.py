@@ -84,6 +84,7 @@ def test_retriever_error_recorded_per_query() -> None:
     pairs = [_gold("q1", "alpha"), _gold("q2", "beta")]
 
     def flaky(q: str) -> list[RetrievedChunk]:
+        """Flaky."""
         if "q2" in q:
             raise RagError(code="rate_limited", message="quota")
         return [_r(1, "alpha")]
