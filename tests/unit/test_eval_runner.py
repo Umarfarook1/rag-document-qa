@@ -98,6 +98,7 @@ def test_retriever_error_recorded_per_query() -> None:
 
 
 def test_runner_rejects_empty_gold_set() -> None:
+    """Test runner rejects empty gold set."""
     with pytest.raises(RagError) as info:
         run_retrieval_eval([], lambda q: [])
     assert info.value.code == "invalid_corpus"
