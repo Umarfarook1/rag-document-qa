@@ -105,6 +105,7 @@ def test_runner_rejects_empty_gold_set() -> None:
 
 
 def test_runner_limit_truncates() -> None:
+    """Test runner limit truncates."""
     pairs = [_gold(f"q{i}", "alpha") for i in range(10)]
     rep = run_retrieval_eval(pairs, lambda q: [_r(1, "alpha")], limit=3)
     assert rep.total == 3
