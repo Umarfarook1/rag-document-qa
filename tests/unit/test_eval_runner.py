@@ -113,6 +113,7 @@ def test_runner_limit_truncates() -> None:
 
 
 def test_runner_records_top_chunk_metadata() -> None:
+    """Test runner records top chunk metadata."""
     pairs = [_gold("q1", "alpha")]
     rep = run_retrieval_eval(pairs, lambda q: [_r(1, "alpha")])
     assert rep.per_query[0].top_chunk_id == "c1"
