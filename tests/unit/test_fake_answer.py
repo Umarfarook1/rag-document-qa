@@ -1,3 +1,4 @@
+"""Test fake answer module."""
 import pytest
 
 from rag_document_qa.answer.fake import FakeAnswerGenerator
