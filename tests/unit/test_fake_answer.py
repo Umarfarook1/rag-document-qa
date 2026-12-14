@@ -8,6 +8,7 @@ from rag_document_qa.types import Chunk, Question, RetrievedChunk
 
 
 def _mk_retrieved(text: str, score: float, rank: int = 1) -> RetrievedChunk:
+    """Mk retrieved."""
     return RetrievedChunk(
         chunk=Chunk(
             id="c1",
