@@ -25,6 +25,7 @@ def _mk_retrieved(text: str, score: float, rank: int = 1) -> RetrievedChunk:
 
 
 def test_implements_protocol() -> None:
+    """Test implements protocol."""
     assert isinstance(FakeAnswerGenerator(), AnswerGenerator)
 
 
