@@ -30,6 +30,7 @@ def test_implements_protocol() -> None:
 
 
 def test_echo_first_returns_top_chunk_with_citation() -> None:
+    """Test echo first returns top chunk with citation."""
     g = FakeAnswerGenerator(mode="echo_first")
     q = Question(id="q", text="?", metadata={})
     r = [_mk_retrieved("the answer is 42", 0.85)]
