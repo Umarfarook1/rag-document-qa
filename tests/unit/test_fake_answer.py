@@ -42,6 +42,7 @@ def test_echo_first_returns_top_chunk_with_citation() -> None:
 
 
 def test_echo_first_no_retrieval_falls_back_to_no_answer() -> None:
+    """Test echo first no retrieval falls back to no answer."""
     g = FakeAnswerGenerator(mode="echo_first")
     q = Question(id="q", text="?", metadata={})
     out = g.generate(q, [])
