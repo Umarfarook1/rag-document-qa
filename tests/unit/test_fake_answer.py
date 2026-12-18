@@ -51,6 +51,7 @@ def test_echo_first_no_retrieval_falls_back_to_no_answer() -> None:
 
 
 def test_no_citation_mode() -> None:
+    """Test no citation mode."""
     g = FakeAnswerGenerator(mode="no_citation")
     q = Question(id="q", text="?", metadata={})
     r = [_mk_retrieved("ctx", 0.9)]
