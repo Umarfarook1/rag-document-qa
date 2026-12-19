@@ -61,6 +61,7 @@ def test_no_citation_mode() -> None:
 
 
 def test_low_confidence_mode() -> None:
+    """Test low confidence mode."""
     g = FakeAnswerGenerator(mode="low_confidence")
     q = Question(id="q", text="?", metadata={})
     r = [_mk_retrieved("ctx", 0.9)]
