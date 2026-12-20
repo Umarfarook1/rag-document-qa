@@ -71,6 +71,7 @@ def test_low_confidence_mode() -> None:
 
 
 def test_raises_mode() -> None:
+    """Test raises mode."""
     g = FakeAnswerGenerator(mode="raises")
     q = Question(id="q", text="?", metadata={})
     with pytest.raises(RagError) as info:
