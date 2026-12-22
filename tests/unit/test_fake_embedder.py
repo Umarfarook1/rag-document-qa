@@ -1,3 +1,4 @@
+"""Test fake embedder module."""
 import numpy as np
 import pytest
 
