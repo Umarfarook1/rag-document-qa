@@ -13,6 +13,7 @@ def test_implements_protocol() -> None:
 
 
 def test_name_version_dim() -> None:
+    """Test name version dim."""
     e = FakeEmbedder(dim=32)
     assert e.name == "fake-hash-embedder"
     assert e.version == "1"
