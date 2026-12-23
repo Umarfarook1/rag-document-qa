@@ -7,6 +7,7 @@ from rag_document_qa.protocols import Embedder
 
 
 def test_implements_protocol() -> None:
+    """Test implements protocol."""
     e = FakeEmbedder(dim=8)
     assert isinstance(e, Embedder)
 
