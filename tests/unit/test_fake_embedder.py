@@ -21,6 +21,7 @@ def test_name_version_dim() -> None:
 
 
 def test_encode_returns_correct_shape() -> None:
+    """Test encode returns correct shape."""
     e = FakeEmbedder(dim=16)
     out = e.encode(["a", "b", "c"])
     assert out.shape == (3, 16)
