@@ -29,6 +29,7 @@ def test_encode_returns_correct_shape() -> None:
 
 
 def test_encode_empty_returns_empty_2d() -> None:
+    """Test encode empty returns empty 2d."""
     e = FakeEmbedder(dim=16)
     out = e.encode([])
     assert out.shape == (0, 16)
