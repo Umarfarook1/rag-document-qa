@@ -36,6 +36,7 @@ def test_encode_empty_returns_empty_2d() -> None:
 
 
 def test_encode_is_deterministic() -> None:
+    """Test encode is deterministic."""
     e = FakeEmbedder(dim=16)
     a = e.encode(["hello world"])
     b = e.encode(["hello world"])
