@@ -53,6 +53,7 @@ def test_different_texts_get_different_vectors() -> None:
 
 
 def test_encoded_vectors_are_unit_norm() -> None:
+    """Test encoded vectors are unit norm."""
     e = FakeEmbedder(dim=16)
     out = e.encode(["a", "b", "c"])
     norms = np.linalg.norm(out, axis=1)
