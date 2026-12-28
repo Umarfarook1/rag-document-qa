@@ -44,6 +44,7 @@ def test_encode_is_deterministic() -> None:
 
 
 def test_different_texts_get_different_vectors() -> None:
+    """Test different texts get different vectors."""
     e = FakeEmbedder(dim=16)
     out = e.encode(["alpha", "beta"])
     # Cosine should be < 1.0 for different inputs (very high probability with sha256 seed).
