@@ -61,6 +61,7 @@ def test_encoded_vectors_are_unit_norm() -> None:
 
 
 def test_zero_dim_rejected() -> None:
+    """Test zero dim rejected."""
     with pytest.raises(ValueError, match="positive"):
         FakeEmbedder(dim=0)
 
