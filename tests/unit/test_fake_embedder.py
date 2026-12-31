@@ -67,5 +67,6 @@ def test_zero_dim_rejected() -> None:
 
 
 def test_negative_dim_rejected() -> None:
+    """Test negative dim rejected."""
     with pytest.raises(ValueError, match="positive"):
         FakeEmbedder(dim=-3)
