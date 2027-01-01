@@ -1,3 +1,4 @@
+"""Test golden finder module."""
 import json
 from pathlib import Path
 
