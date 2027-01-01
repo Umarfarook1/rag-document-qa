@@ -9,6 +9,7 @@ from rag_document_qa.evals.golden_finder import load_finder_jsonl
 
 
 def _write_jsonl(path: Path, rows: list[dict]) -> None:
+    """Write jsonl."""
     path.write_text("\n".join(json.dumps(r) for r in rows), encoding="utf-8")
 
 
